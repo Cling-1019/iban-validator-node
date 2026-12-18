@@ -1,5 +1,5 @@
-// Bulk IBAN checksum validator: strip spaces, uppercase, shape check,
-// then mod-97 over the rearranged digit string in chunks (no big ints).
+// Fast bulk IBAN checksum validator: strip spaces, uppercase, shape check,
+// then mod-97 over the rearranged digits, chunked (no big ints).
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
